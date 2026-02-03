@@ -1,0 +1,23 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vscode/
+
+## OS / tooling
+*.swp
+*.tmp
+*.log
+.vs/
+Thumbs.db
+Desktop.ini
+
+## Packages
+packages/
+
+## Build artifacts
+artifacts/
+TestResults/
